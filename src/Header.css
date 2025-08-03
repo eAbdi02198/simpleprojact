@@ -1,0 +1,19 @@
+.header {
+    width: 100%;
+    min-height: 100vh; /* به جای height */
+    background-image: url("../public/images/large_a94eba63-7081-44d1-9491-d81113e6c266.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  @media (max-width: 768px) {
+    .header {
+      gap: 40px;
+      padding: 20px;
+    }
+  }

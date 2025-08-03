@@ -1,0 +1,78 @@
+.invalidation {
+    width: 100%;
+    min-height: 30vh; /* حداقل اندازه کل صفحه */
+    background-image: url("../public/images/large_a94eba63-7081-44d1-9491-d81113e6c266.webp");
+    background-repeat: no-repeat;
+    background-size: cover; /* بک‌گراند کل بخش رو می‌پوشونه */
+    background-position: center;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* متن وسط عمودی */
+    align-items: center; /* متن وسط افقی */
+    text-align: center;
+    padding: 20px;
+    color: white; /* متن روی بک‌گراند روشن باشه */
+    position: relative;
+  }
+  
+  /* یک لایه تاریک روی عکس برای خوانایی متن */
+  .invalidation::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4); 
+    z-index: 0;
+  }
+  
+  .invalidation h1,
+  .invalidation p,
+  .invalidation a {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .invalidation h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+  
+  .invalidation p {
+    max-width: 600px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+  }
+  
+  .invalidation a {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #ff7b54;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  .invalidation a:hover {
+    background: #ff5722;
+  }
+  
+  /* ریسپانسیو برای تبلت و موبایل */
+  @media (max-width: 992px){
+    .invalidation h1 {
+      font-size: 2.5rem;
+    }
+  }
+  
+  @media (max-width: 576px){
+    .invalidation h1 {
+      font-size: 1.8rem;
+    }
+    .invalidation p {
+      font-size: 1rem;
+    }
+  }

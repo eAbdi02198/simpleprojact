@@ -1,0 +1,48 @@
+.services-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* سه تا ستون */
+    gap: 20px;
+    margin-top: 20px;
+  }
+  .service-page{
+    padding: 20px;
+  }
+  
+  .service-card{
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+  }
+  
+  .service-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+  
+  .service-card h2{
+    margin: 10px 0;
+    font-size: 1.3rem;
+    color: #333;
+  }
+  
+  .service-card p{
+    color: #666;
+    font-size: 0.9rem;
+  }
+  
+  /* ریسپانسیو: تو تبلت دو ستونی بشه */
+  @media (max-width: 992px){
+    .services-container{
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  /* ریسپانسیو: تو موبایل تک ستونی بشه */
+  @media (max-width: 576px){
+    .services-container{
+      grid-template-columns: 1fr;
+    }
+  }

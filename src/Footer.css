@@ -1,0 +1,36 @@
+.footer {
+    width: 100%;
+    background: linear-gradient(90deg, #ff7eb3, #ff758c, #ff6a88, #ff99ac);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    position: relative;
+    bottom: 0;
+    left: 0;
+  }
+  
+  .footer span {
+    font-weight: bold;
+    color: #ffe082;
+    animation: glow 1.5s ease-in-out infinite alternate;
+  }
+  
+  /* افکت نور ملایم روی اسم تو */
+  @keyframes glow {
+    from {
+      text-shadow: 0 0 5px #ffe082, 0 0 10px #ffe082, 0 0 15px #ffe082;
+    }
+    to {
+      text-shadow: 0 0 15px #ffd54f, 0 0 30px #ffd54f, 0 0 45px #ffd54f;
+    }
+  }
+  
+  /* ریسپانسیو برای موبایل */
+  @media (max-width: 600px) {
+    .footer {
+      font-size: 15px;
+      padding: 15px 0;
+    }
+  }

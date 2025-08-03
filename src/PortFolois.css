@@ -1,0 +1,148 @@
+.portfoloist {
+    width: 90%;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .portfoloist h1 {
+    font-size: 55px;
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  .menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* اگه جا نشد بره خط بعد */
+  }
+  
+  .menu ul li a {
+    text-decoration: none;
+    color: #444;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+  }
+  
+  .menu ul li a:hover {
+    color: white;
+    background-color: #ff7b54;
+    border-color: #ff7b54;
+  }
+  
+  /* ریسپانسیو برای تبلت */
+  @media (max-width: 992px) {
+    .portfoloist h1 {
+      font-size: 40px;
+    }
+  
+    .menu ul {
+      gap: 20px;
+    }
+  
+    .menu ul li a {
+      font-size: 18px;
+      padding: 8px 16px;
+    }
+  }
+  
+  /* ریسپانسیو برای موبایل */
+  @media (max-width: 576px) {
+    .portfoloist h1 {
+      font-size: 28px;
+    }
+  
+    .menu ul {
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    .menu ul li a {
+      width: 100%;
+      display: block;
+    }
+  }
+  .image-container{
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .portfoloist {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+  }
+  
+  .portfoloist h1 {
+    font-size: 55px;
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  .menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 40px 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .menu ul li a {
+    text-decoration: none;
+    color: #444;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+  }
+  
+  .menu ul li a:hover {
+    color: white;
+    background-color: #ff7b54;
+    border-color: #ff7b54;
+  }
+  
+  /* گرید تصاویر */
+  .image-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* سه ستون دسکتاپ */
+    gap: 0; /* بدون فاصله بین عکس‌ها */
+  }
+  
+  .image-container .img img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover; /* عکس رو پر می‌کنه */
+  }
+  
+  /* ریسپانسیو برای تبلت */
+  @media (max-width: 992px) {
+    .portfoloist h1 {
+      font-size: 40px;
+    }
+    .image-container {
+      grid-template-columns: repeat(2, 1fr); /* دوتا کنار هم */
+    }
+  }
+  
+  /* ریسپانسیو برای موبایل */
+  @media (max-width: 576px) {
+    .portfoloist h1 {
+      font-size: 28px;
+    }
+    .image-container {
+      grid-template-columns: 1fr; /* یکی زیر هم */
+    }
+  }

@@ -1,0 +1,58 @@
+.container {
+    width: 100%;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    max-width: 1200px;
+    width: 100%;
+    flex-wrap: wrap; /* برای ریسپانسیو مهمه */
+  }
+  
+  .col {
+    flex: 1;
+    min-width: 280px; /* تا خیلی جمع نشه تو موبایل */
+  }
+  
+  .col img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    object-fit: cover;
+  }
+  
+  .col h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: gold;
+    text-transform: capitalize;
+  }
+  
+  .col p {
+    font-size: 18px;
+    color: black;
+    line-height: 1.8;
+    text-align: justify;
+  }
+  
+  /* --- ریسپانسیو برای تبلت و موبایل --- */
+  @media (max-width: 992px) {
+    .row {
+      flex-direction: column;
+      text-align: center;
+    }
+    .col h1 {
+      font-size: 32px;
+    }
+    .col p {
+      font-size: 16px;
+      text-align: center;
+    }
+  }

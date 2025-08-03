@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/simpleprojact/static/css/main.0a36410b.css",
+    "main.js": "/simpleprojact/static/js/main.b3e51061.js",
+    "static/media/large_a94eba63-7081-44d1-9491-d81113e6c266.webp": "/simpleprojact/static/media/large_a94eba63-7081-44d1-9491-d81113e6c266.99b2d8c4c97c73019d5b.webp",
+    "index.html": "/simpleprojact/index.html",
+    "main.0a36410b.css.map": "/simpleprojact/static/css/main.0a36410b.css.map",
+    "main.b3e51061.js.map": "/simpleprojact/static/js/main.b3e51061.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0a36410b.css",
+    "static/js/main.b3e51061.js"
+  ]
+}
